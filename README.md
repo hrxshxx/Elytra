@@ -19,6 +19,7 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 - **Native and light.** SwiftUI and AVFoundation, Liquid Glass from the system itself on macOS 26. No Electron, no web views, no background services. The whole app is under 25 MB.
 - **Plays almost anything.** Drop in MP4, MOV, WebM, MKV, AVI, GIF, animated WebP and more. Anything the Mac can't hardware-decode is converted once, on import, to efficient HEVC.
 - **One simple window.** Library and Settings live together in one window that shows in the Dock while it's open, then tucks back into the menu bar when you close it.
+- **Updates itself.** When a new version is out, an **Update** button appears in the menu bar. One click installs it, and a What's New window shows what changed.
 - **You stay in control.** Pick when wallpapers play, per display and per wallpaper, with global shortcuts for pause and next.
 
 ## Features
@@ -72,6 +73,8 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 3. Launch Elytra. Its window opens with your Library and Settings side by side, and it shows in the Dock while the window is open.
 4. Drop in a video. Close the window and Elytra keeps running quietly in the menu bar; choose **Open Elytra** there (or click it in the Dock) to bring it back.
 
+**Updating:** from 1.4.0 on, Elytra updates itself. If you have 1.3.0 or earlier, install 1.4.0 from Releases once.
+
 > This build is not notarised. If macOS says it can't verify the developer, right-click **Elytra** in Applications, choose **Open**, then **Open** again. You only need to do this once.
 
 **Requirements:** macOS 14 Sonoma or later, on Apple silicon or Intel (one universal app). The animated lock screen needs a Mac that can encode 10-bit HEVC, which includes all Apple silicon Macs.
@@ -84,7 +87,7 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 
 ## Privacy
 
-Elytra has no network code and no analytics. Your wallpapers stay in `~/Library/Application Support/Elytra`.
+Elytra has no analytics or tracking. Its only network request is checking this GitHub page for new versions. Your wallpapers stay in `~/Library/Application Support/Elytra`.
 
 ## FAQ
 

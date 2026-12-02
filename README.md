@@ -16,7 +16,7 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 ## Why Elytra
 
 - **Uses almost no power.** Playback uses the Mac's hardware media engine. It pauses itself when windows cover the desktop, on battery, in Low Power Mode, under thermal pressure or when the screen locks, and after five minutes paused it unloads the video completely. **0% CPU when paused · about 2% while playing 4K.**
-- **Native and light.** SwiftUI and AVFoundation, Liquid Glass from the system itself. No Electron, no web views, no background services. The whole app is under 25 MB.
+- **Native and light.** SwiftUI and AVFoundation, Liquid Glass from the system itself on macOS 26. No Electron, no web views, no background services. The whole app is under 25 MB.
 - **Plays almost anything.** Drop in MP4, MOV, WebM, MKV, AVI, GIF, animated WebP and more. Anything the Mac can't hardware-decode is converted once, on import, to efficient HEVC.
 - **One simple window.** Library and Settings live together in one window that shows in the Dock while it's open, then tucks back into the menu bar when you close it.
 - **You stay in control.** Pick when wallpapers play, per display and per wallpaper, with global shortcuts for pause and next.
@@ -74,7 +74,7 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 
 > This build is not notarised. If macOS says it can't verify the developer, right-click **Elytra** in Applications, choose **Open**, then **Open** again. You only need to do this once.
 
-**Requirements:** macOS 26 Tahoe or later, on any Mac that runs it: Apple silicon or Intel (one universal app).
+**Requirements:** macOS 14 Sonoma or later, on Apple silicon or Intel (one universal app). The animated lock screen needs a Mac that can encode 10-bit HEVC, which includes all Apple silicon Macs.
 
 ## Tips for the best wallpapers
 

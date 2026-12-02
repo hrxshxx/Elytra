@@ -74,7 +74,7 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 
 > This build is not notarised. If macOS says it can't verify the developer, right-click **Elytra** in Applications, choose **Open**, then **Open** again. You only need to do this once.
 
-**Requirements:** macOS 26 Tahoe or later, Apple silicon.
+**Requirements:** macOS 26 Tahoe or later, on any Mac that runs it: Apple silicon or Intel (one universal app).
 
 ## Tips for the best wallpapers
 

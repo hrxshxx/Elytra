@@ -68,7 +68,7 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 
 ## Install
 
-1. Download **Elytra-x.y.z-AppleSilicon.dmg** (M-series Macs) or **Elytra-x.y.z-Intel.dmg** (Intel Macs) from [Releases](../../releases/latest).
+1. Download **Elytra-x.y.z-M-series-AppleSilicon.dmg** (M-series Macs) or **Elytra-x.y.z-Intel.dmg** (Intel Macs) from [Releases](../../releases/latest).
 2. Open it and drag **Elytra** into **Applications**.
 3. Launch Elytra. Its window opens with your Library and Settings side by side, and it shows in the Dock while the window is open.
 4. Drop in a video. Close the window and Elytra keeps running quietly in the menu bar; choose **Open Elytra** there (or click it in the Dock) to bring it back.

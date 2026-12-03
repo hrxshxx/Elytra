@@ -2,16 +2,16 @@
   <img src="screenshots/icon.png" width="128" alt="Elytra app icon">
 </p>
 
-<h1 align="center">Elytra</h1>
+<h1 align="center">Elytra: Live Wallpapers for Mac</h1>
 
-<p align="center"><b>Live wallpapers for your Mac, without the battery tax.</b><br>
-A native macOS menu-bar app that plays video wallpapers behind your desktop icons, and stays out of the way when you can't see them.</p>
+<p align="center"><b>Animated video wallpapers for your Mac desktop and lock screen, without the battery tax.</b><br>
+Elytra is a free, native macOS app that plays any video, GIF or animated WebP as your desktop wallpaper, behind your icons, and pauses itself when you can't see it. A lightweight Wallpaper Engine alternative for Mac, built for both Apple silicon and Intel.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download for macOS ▸</b></a>
+  <a href="../../releases/latest"><b>Download Elytra for Mac (free) ▸</b></a>
 </p>
 
-![Elytra Library and menu bar controls over a live Aurora wallpaper](screenshots/hero.png)
+![Elytra live wallpaper app for Mac: an animated Aurora video wallpaper on the desktop, with the Elytra Library window and menu bar controls](screenshots/hero.png)
 
 ## Why Elytra
 
@@ -47,13 +47,17 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 - Optional bundled screen saver that plays your current wallpaper when the Mac is idle
 - Your original wallpaper comes back when you quit
 
+## Screenshots
+
+![Elytra Library: a grid of video wallpapers with codec and resolution badges, in one window with Settings](screenshots/library.png)
+
 <p align="center">
-  <img src="screenshots/popover.png" width="380" alt="Elytra menu bar controls">
+  <img src="screenshots/popover.png" width="320" alt="Elytra menu bar controls: now playing, pause, next wallpaper, mute and play mode">
 </p>
 
-![Elytra Settings: playback rules and lock screen options](screenshots/settings.png)
+![Elytra Playback settings: play mode, apps that don't pause, battery and Low Power Mode rules, keyboard shortcuts](screenshots/settings.png)
 
-![Elytra Library](screenshots/library.png)
+![Elytra Lock Screen settings: still frame, animated screen saver and the experimental animated lock screen](screenshots/lock-screen.png)
 
 ## Supported formats
 
@@ -90,6 +94,21 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 Elytra has no analytics or tracking. Its only network request is checking this GitHub page for new versions. Your wallpapers stay in `~/Library/Application Support/Elytra`.
 
 ## FAQ
+
+**Is there a Wallpaper Engine for Mac?**
+Wallpaper Engine itself only runs on Windows. Elytra is a native Mac app that does the core job, live video wallpapers behind your desktop icons, and is built for macOS from the ground up so it uses very little power.
+
+**How do I set a video as my wallpaper on a Mac?**
+Install Elytra, open it, and drag a video (MP4, MOV, WebM, MKV and more) or a GIF into the Library. Click it and it becomes your desktop wallpaper right away, on every display or just one.
+
+**Do live wallpapers drain the battery on a Mac?**
+They can, which is why Elytra pauses by default whenever windows cover the desktop, on battery, in Low Power Mode or when the Mac gets hot. It decodes video on the Mac's hardware media engine: about 2% CPU while playing 4K and 0% when paused.
+
+**Is Elytra free?**
+Yes. Download it from [Releases](../../releases/latest). There are no ads, accounts or in-app purchases.
+
+**Which download do I need?**
+**AppleSilicon** for Macs with an M1 or later chip, **Intel** for Intel Macs. Not sure? Open the Apple menu > About This Mac: "Chip: Apple M…" means Apple silicon.
 
 **Can Elytra animate the lock screen?**
 Yes, as an experimental option. macOS has no official API for this, so Elytra uses the same approach as other wallpaper apps: it re-encodes your video once (about 2 minutes) into the format of Apple's Aerial wallpapers and swaps it into one Aerial slot. Each wallpaper is prepared once, so switching back to one you've used before is instant. While the Mac is locked, the desktop wallpaper and its sound pause, because the lock screen plays its own silent copy. A macOS update can undo it; turn on **Re-apply after macOS updates** if you want Elytra to put it back automatically. **Restore Apple Wallpaper** reverts everything.

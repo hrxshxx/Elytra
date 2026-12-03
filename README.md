@@ -68,16 +68,16 @@ A native macOS menu-bar app that plays video wallpapers behind your desktop icon
 
 ## Install
 
-1. Download **Elytra-x.y.z.dmg** from [Releases](../../releases/latest).
+1. Download **Elytra-x.y.z-AppleSilicon.dmg** (M-series Macs) or **Elytra-x.y.z-Intel.dmg** (Intel Macs) from [Releases](../../releases/latest).
 2. Open it and drag **Elytra** into **Applications**.
 3. Launch Elytra. Its window opens with your Library and Settings side by side, and it shows in the Dock while the window is open.
 4. Drop in a video. Close the window and Elytra keeps running quietly in the menu bar; choose **Open Elytra** there (or click it in the Dock) to bring it back.
 
-**Updating:** from 1.4.0 on, Elytra updates itself. If you have 1.3.0 or earlier, install 1.4.0 from Releases once.
+**Updating:** from 1.4.0 on, Elytra updates itself and picks the download for your Mac. If you have 1.3.0 or earlier, install 1.4.0 from Releases once.
 
 > This build is not notarised. If macOS says it can't verify the developer, right-click **Elytra** in Applications, choose **Open**, then **Open** again. You only need to do this once.
 
-**Requirements:** macOS 14 Sonoma or later, on Apple silicon or Intel (one universal app). The animated lock screen needs a Mac that can encode 10-bit HEVC, which includes all Apple silicon Macs.
+**Requirements:** macOS 14 Sonoma or later, on Apple silicon or Intel, with a separate download built for each. The animated lock screen needs a Mac that can encode 10-bit HEVC, which includes all Apple silicon Macs.
 
 ## Tips for the best wallpapers
 
